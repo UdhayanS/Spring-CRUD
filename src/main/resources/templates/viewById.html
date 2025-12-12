@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <a href="/crud/add"><button>Add</button></a>
+    <a href="/crud/view"><button>View</button></a>
+    <a href="/crud/viewById"><button>View by id</button></a>
+    <a href="/crud/edit"><button>Edit</button></a>
+    <a href="/crud/delete"><button>Delete</button></a>
+    <h1>View by ID</h1>
+    <form action="/crud/customerById" method="get">
+        Enter Id: <input type="number" name="id" id="inputValue">
+        <button type="submit">Submit</button>
+    </form>
+
+<!--    <script>-->
+<!--        function setAction(){-->
+
+<!--        const id = document.getElementById("inputValue").value;-->
+<!--        window.location.href = "/crud/view/"+id;-->
+<!--        }-->
+<!--    </script>-->
+</body>
+</html>
